@@ -1,5 +1,3 @@
-Here's your content properly formatted in **Markdown** for your wiki:  
-
 ```markdown
 # 🧑‍💻 Introduction to Large Language Models (LLMs) 🤖
 
