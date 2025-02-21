@@ -21,8 +21,8 @@ Welcome to the workshop! In this session, we’ll learn about **Large Language M
 
 ## 📌 Table of Contents
 
-1. 🧠 [Step 1: Introduction and Prerequisites](#step-1-introduction-and-prerequisites)  
-2. 📦 [Step 2: Importing and Explaining Required Libraries](#step-2-importing-and-explaining-required-libraries)  
+1. 🧠 [Step 1: Introduction and Prerequisites](#🧠-step-1-introduction-and-prerequisites)
+2. 📦 [Step 2: Importing and Explaining Required Libraries](#step-2-importing-and-explaining-required-libraries) 
 3. 🛠️ [Step 3: Constants and Initial Setup](#step-3-constants-and-initial-setup)  
 4. 🖥️ [Step 4: Setting Up the Data](#step-4-setting-up-the-data)  
 5. 🔢 [Step 5: Data Cleaning and Preprocessing](#step-5-data-cleaning-and-preprocessing)  
