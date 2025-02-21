@@ -1,8 +1,3 @@
-```markdown
-# Personal Computer Intro LLMs
-
-**Dr Alzahrani edited this page 5 days ago · 3 revisions**
-
 ## 🧑‍💻 Introduction to Large Language Models (LLMs) 🤖
 
 Welcome to the workshop! In this session, we’ll learn about **Large Language Models (LLMs)**, which help computers understand and create human-like text. We’ll also set up a simple computer environment using Docker to run our code.
