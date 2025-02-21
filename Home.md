@@ -1,3 +1,6 @@
+Here’s your content formatted in **Markdown** for your wiki:  
+
+```markdown
 # 🧑‍💻 Introduction to Large Language Models (LLMs) 🤖
 
 Welcome to the workshop! In this session, we’ll learn about **Large Language Models (LLMs)**, which help computers understand and generate human-like text. We’ll also set up a simple environment using **Docker** to run our code.
@@ -33,4 +36,62 @@ Welcome to the workshop! In this session, we’ll learn about **Large Language M
    Open your terminal and run:
    ```bash
    docker pull huggingface/transformers
+   ```
 
+2. **Run the Docker Container**  
+   Once downloaded, start the container:
+   ```bash
+   docker run -it huggingface/transformers bash
+   ```
+
+---
+
+### 3️⃣ Running Your First Python Code
+Now that your **Docker container** is running, let’s load a model and generate text!
+
+#### Steps:
+
+1. **Import the Libraries**  
+   Inside the Docker container, open Python and type:
+   ```python
+   from transformers import GPT2LMHeadModel, GPT2Tokenizer
+   ```
+
+2. **Load the Model**  
+   Initialize the **GPT-2** model and tokenizer:
+   ```python
+   model = GPT2LMHeadModel.from_pretrained("gpt2")
+   tokenizer = GPT2Tokenizer.from_pretrained("gpt2")
+   ```
+
+3. **Generate Text**  
+   Provide an input sentence and let the model complete it:
+   ```python
+   input_text = "Once upon a time, in a faraway land, there was a dragon."
+   input_ids = tokenizer.encode(input_text, return_tensors="pt")
+   output = model.generate(input_ids, max_length=100)
+   generated_text = tokenizer.decode(output[0], skip_special_tokens=True)
+   print(generated_text)
+   ```
+
+---
+
+### 4️⃣ What Happened?
+- The model **completed the story for you** using its learned patterns.
+- This is an example of how **LLMs generate human-like text**.
+
+---
+
+## 📚 Next Steps
+Now that you’ve set up your environment and generated text, try experimenting with:
+- **Other LLM models** from Hugging Face.
+- **Tasks like** answering questions or translating languages.
+
+---
+
+## 🤔 Questions?
+If you need help, feel free to ask!  
+Let’s have fun learning with AI! 🎉  
+```
+
+This Markdown file will render nicely in a wiki with **headers, bullet points, code blocks, and emoji icons**. Let me know if you need further refinements! 🚀
