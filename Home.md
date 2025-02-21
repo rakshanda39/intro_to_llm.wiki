@@ -32,6 +32,23 @@ Welcome to the workshop! In this session, we’ll learn about **Large Language M
 9. 📁 [Step 9: Saving Processed Data](#step-9-saving-processed-data)  
 10. 🏁 [Step 10: Wrapping Up and Next Steps](#step-10-wrapping-up-and-next-steps)
 
+## 🧠 Step 1: Introduction and Prerequisites  
+
+Welcome to this workshop! In this step, we will cover the basics before diving into using OpenAI’s GPT API.  
+
+### 🔹 What You’ll Learn  
+- Overview of Large Language Models (LLMs)  
+- Understanding the capabilities of GPT models  
+- Prerequisites for working with GPT in a Jupyter Notebook  
+
+### 🛠 Prerequisites  
+Before proceeding, ensure you have:  
+- Basic knowledge of Python  
+- Jupyter Notebook installed  
+- An OpenAI API key (sign up at [OpenAI](https://openai.com) if you don’t have one)  
+
+Once you're ready, move on to **Step 2: Importing and Explaining Required Libraries**! 🚀  
+
 ## 📝 Step-by-Step Guide
 
 ### 1. What Are Large Language Models (LLMs)?
