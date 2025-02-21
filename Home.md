@@ -19,9 +19,6 @@ Welcome to the workshop! In this session, we’ll learn about **Large Language M
 
 ---
 
-Here’s your content divided into the **10 steps** from your **Table of Contents**, formatted in Markdown:  
-
-```markdown
 # 📌 Table of Contents
 
 1. 🧠 [Step 1: Introduction and Prerequisites](#step-1-introduction-and-prerequisites)
