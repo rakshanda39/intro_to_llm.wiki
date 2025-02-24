@@ -8,6 +8,15 @@ Welcome to this hands-on workshop on **Large Language Models (LLMs)!** In this s
 
 ---
 
+### 🎯 **Goals**
+By the end of this workshop, you will:
+- Understand the basics of Large Language Models
+- Learn how to set up and use LLMs in Google Colab
+- Experiment with different LLMs for text generation
+- Discuss the ethical implications of AI-generated content
+
+---
+
 ### 🛠 **Setup: Google Colab & Hugging Face API Key**
 
 Before we begin, follow these steps to set up your environment:
@@ -36,33 +45,31 @@ Before we begin, follow these steps to set up your environment:
 
 ---
 
-### 🤖 **Using a Pretrained LLM**
+### 🔍 **Steps to Use a Pretrained LLM**
 
-Now, let's generate text using a pretrained model from Hugging Face!
+1. **Load a text generation model**:
 
-```python
-from transformers import pipeline
+   ```python
+   from transformers import pipeline
 
-# Load a text generation model
-generator = pipeline("text-generation", model="gpt2")
+   generator = pipeline("text-generation", model="gpt2")
+   ```
 
-# Generate text
-prompt = "Once upon a time, in a world powered by AI,"
-output = generator(prompt, max_length=50, num_return_sequences=1)
+2. **Provide a prompt and generate text**:
 
-# Print result
-print(output[0]['generated_text'])
-```
+   ```python
+   prompt = "Once upon a time, in a world powered by AI,"
+   output = generator(prompt, max_length=50, num_return_sequences=1)
+   print(output[0]['generated_text'])
+   ```
 
----
+3. **Experiment with Different Models**:
+   Try using different models from Hugging Face, such as:
+   - `facebook/opt-1.3b`
+   - `EleutherAI/gpt-neo-2.7B`
+   - `bigscience/bloom-560m`
 
-### 🎯 **Your Task: Experiment with Different Models!**
-Try using different models from Hugging Face, such as:
-- `facebook/opt-1.3b`
-- `EleutherAI/gpt-neo-2.7B`
-- `bigscience/bloom-560m`
-
-Change the `model=` parameter in the code and see how outputs differ!
+   Change the `model=` parameter in the code and see how outputs differ!
 
 ---
 
