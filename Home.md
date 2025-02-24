@@ -92,3 +92,10 @@ Text Generation Code | Updated to use pipeline('text-generation', model='gpt2').
 Question Answering | Used Hugging Face’s distilbert-base-uncased-distilled-squad.
 Expected Output | Provided sample outputs for text generation and QA tasks.
 Next Workshop | Changed topic to fine-tuning LLMs for customization.
+
+
+<pre><code>
+This version sticks to **Hugging Face’s Transformers** library while keeping everything clear and engaging. Let me know if you'd like any tweaks! 🚀😊
+</code></pre></body></html><!--EndFragment-->
+</body>
+</html>
