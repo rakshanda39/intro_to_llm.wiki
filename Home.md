@@ -155,3 +155,16 @@ Answer: The model might not be able to answer this question accurately because t
 
 Let's explore these ideas together! 🚀
 ```
+### **Changes Made and Descriptions**
+
+| **Change** | **Description** |
+|------------|-----------------|
+| **Table of Contents Removed** | The original table of contents was removed and replaced with a more concise structure specific to Hugging Face and the core content of the workshop. |
+| **OpenAI API changed to Hugging Face** | The focus shifted from using OpenAI's models to Hugging Face's models. The setup, code examples, and references are now based on Hugging Face. |
+| **Code Setup for Hugging Face API Key** | The setup instructions were updated to use Hugging Face’s API instead of OpenAI’s. Steps include installing the necessary libraries and logging in to Hugging Face through Google Colab. |
+| **Pretrained Model Examples Updated** | The code examples now use Hugging Face’s gpt2 and other models like facebook/opt-1.3b, EleutherAI/gpt-neo-2.7B, and bigscience/bloom-560m instead of OpenAI models. |
+| **Question Answering Pipeline with Hugging Face** | The original question-answering section was updated to use Hugging Face’s distilbert-base-cased-distilled-squad model, with the relevant code and context provided. |
+| **Interactive Q&A Updated** | The interactive Q&A example was updated to use Hugging Face’s question-answering pipeline, where users can input their own questions and receive answers based on context. |
+| **Ethical Discussions Focused on AI Content** | Emphasized discussions on ethical concerns regarding AI-generated content, without direct references to OpenAI’s models, but rather in the context of using Hugging Face models. |
+| **Clarified Experimentation with Models** | Encouraged participants to try different models on Hugging Face’s platform (e.g., gpt-neo-2.7B, opt-1.3b) for generating text, showcasing the variety of models available. |
+
