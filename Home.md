@@ -24,24 +24,24 @@ Before we begin, follow these steps to set up your environment:
 1. **Open Google Colab**: [Click here](https://colab.research.google.com/)
 2. **Install the Required Libraries**: Run the following code in a new Colab cell:
 
-   ```python
-   !pip install transformers
-   !pip install torch
-   !pip install datasets
-   ```
+```python
+!pip install transformers
+!pip install torch
+!pip install datasets
+```
 
-3. **Get Your Hugging Face API Key**:
+3. **Get Your [Hugging Face](https://huggingface.co/) API Key**:
    - Go to [Hugging Face](https://huggingface.co/)
    - Sign up or log in
    - Click on your profile > Settings > Access Tokens
-   - Create a new token (Select `Read` access)
+   - Create a new token (Select Read access)
 
 4. **Login to Hugging Face in Colab**:
 
-   ```python
-   from huggingface_hub import login
-   login("your_huggingface_api_key_here")
-   ```
+```python
+from huggingface_hub import login
+login("your_huggingface_api_key_here")
+```
 
 ---
 
@@ -51,19 +51,23 @@ Before we begin, follow these steps to set up your environment:
 
 1. **Load a text generation model**:
 
-   ```python
-   from transformers import pipeline
+```python
+from transformers import pipeline
 
-   generator = pipeline("text-generation", model="gpt2")
-   ```
+# Load a text generation pipeline
+generator = pipeline("text-generation", model="gpt2")
+```
 
 2. **Provide a prompt and generate text**:
 
-   ```python
-   prompt = "Once upon a time, in a world powered by AI,"
-   output = generator(prompt, max_length=50, num_return_sequences=1)
-   print(output[0]['generated_text'])
-   ```
+```python
+# Provide a prompt
+prompt = "Once upon a time, in a world powered by AI,"
+
+# Generate text
+output = generator(prompt, max_length=50, num_return_sequences=1)
+print(output[0]['generated_text'])
+```
 
 3. **Experiment with Different Models**:
    Try using different models from Hugging Face, such as:
@@ -77,23 +81,70 @@ Before we begin, follow these steps to set up your environment:
 
 1. **Load a question-answering model**:
 
-   ```python
-   qa_pipeline = pipeline("question-answering", model="distilbert-base-cased-distilled-squad")
-   ```
+```python
+# Load a question-answering pipeline
+qa_pipeline = pipeline("question-answering", model="distilbert-base-cased-distilled-squad")
+```
 
 2. **Ask a question based on context**:
 
-   ```python
-   context = "Hugging Face is a company based in New York that develops machine learning models."
-   question = "Where is Hugging Face based?"
-   
-   result = qa_pipeline(question=question, context=context)
-   print(result['answer'])
-   ```
+```python
+# Define the context
+context = "Hugging Face is a company based in New York that develops machine learning models."
 
-3. **Try Different Contexts & Questions!**
-   - Change the `context` and `question` values to test different queries.
+# Define the question
+question = "Where is Hugging Face based?"
+
+# Get the answer from the model
+result = qa_pipeline(question=question, context=context)
+print(result['answer'])
+```
+
+#### **Expected Output**:
+When the code is run, it will output the following answer:
+
+```text
+New York
+```
+
+3. **Try Different Contexts & Questions**:
+   - Change the context and question values to test different queries.
    - Experiment with different models like `bert-large-uncased-whole-word-masking-finetuned-squad`.
+
+---
+
+### 🚀 **Interactive Question-Answering**
+
+You can also interact with the model by entering your own questions. Here's how to do that:
+
+```python
+# Define the context
+context = "Hugging Face is a company based in New York that develops machine learning models."
+
+# Ask the user for their question
+question = input("Please enter your question: ")
+
+# Get the answer from the model
+result = qa_pipeline(question=question, context=context)
+
+# Output the answer
+print(f"Answer: {result['answer']}")
+```
+
+#### **Expected Output**:
+When you run this, the system will prompt you to enter your own question. For example:
+
+```text
+Please enter your question: Where is Hugging Face based?
+Answer: New York
+```
+
+If you change the question, you might see something like:
+
+```text
+Please enter your question: Who is the CEO of Hugging Face?
+Answer: The model might not be able to answer this question accurately because the context doesn't provide this information.
+```
 
 ---
 
@@ -103,3 +154,4 @@ Before we begin, follow these steps to set up your environment:
 - How can we use LLMs responsibly?
 
 Let's explore these ideas together! 🚀
+```
