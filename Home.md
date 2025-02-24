@@ -3,7 +3,7 @@
 ### 📌 **Overview**
 Welcome to this hands-on workshop on **Large Language Models (LLMs)!** In this session, you will:
 - Learn what LLMs are and how they work
-- Explore how to use LLMs to generate text
+- Explore how to use LLMs to generate text and answer questions
 - Work with **Google Colab** and **Hugging Face API** to run your own LLMs
 
 ---
@@ -12,7 +12,7 @@ Welcome to this hands-on workshop on **Large Language Models (LLMs)!** In this s
 By the end of this workshop, you will:
 - Understand the basics of Large Language Models
 - Learn how to set up and use LLMs in Google Colab
-- Experiment with different LLMs for text generation
+- Experiment with different LLMs for text generation and question answering
 - Discuss the ethical implications of AI-generated content
 
 ---
@@ -47,6 +47,8 @@ Before we begin, follow these steps to set up your environment:
 
 ### 🔍 **Steps to Use a Pretrained LLM**
 
+#### **1. Generate Text Using LLMs**
+
 1. **Load a text generation model**:
 
    ```python
@@ -71,10 +73,32 @@ Before we begin, follow these steps to set up your environment:
 
    Change the `model=` parameter in the code and see how outputs differ!
 
+#### **2. Use LLMs for Question Answering**
+
+1. **Load a question-answering model**:
+
+   ```python
+   qa_pipeline = pipeline("question-answering", model="distilbert-base-cased-distilled-squad")
+   ```
+
+2. **Ask a question based on context**:
+
+   ```python
+   context = "Hugging Face is a company based in New York that develops machine learning models."
+   question = "Where is Hugging Face based?"
+   
+   result = qa_pipeline(question=question, context=context)
+   print(result['answer'])
+   ```
+
+3. **Try Different Contexts & Questions!**
+   - Change the `context` and `question` values to test different queries.
+   - Experiment with different models like `bert-large-uncased-whole-word-masking-finetuned-squad`.
+
 ---
 
 ### 📢 **Discussion & Next Steps**
-- How do LLMs generate text?
+- How do LLMs generate text and answer questions?
 - What are some ethical concerns of AI-generated content?
 - How can we use LLMs responsibly?
 
