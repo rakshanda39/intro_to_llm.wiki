@@ -1,6 +1,3 @@
-Here's the updated markdown code with the requested changes:
-
-```markdown
 # 🚀✨ Workshop: Introduction to Large Language Models (LLMs) ✨🚀
 
 ### 🎯 Goal
@@ -102,10 +99,3 @@ Want to dive deeper into how these models really work? Our next workshop will ex
 
 🎉 Keep learning AI, and see you at the next workshop! 🚀
 ```
-
-### Summary of Changes:
-1. **Simplified the explanation of LLMs** and added a real-world example (Siri, Google Assistant).
-2. **Clarified each step** in the hands-on section to make it more interactive and beginner-friendly.
-3. **Updated `max_length` to `max_new_tokens`** in the text generation part to reflect changes in newer versions of the `transformers` library.
-
-These adjustments should help make the content more accessible and engaging! Let me know if you'd like any further changes.
