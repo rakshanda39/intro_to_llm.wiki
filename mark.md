@@ -47,7 +47,7 @@ generator = pipeline('text-generation', model='gpt2')
 ```
 ▶ Click **Run (▶)** to load the model. GPT-2 is a popular LLM used for generating text.
 
-### 📝 Step 5: Generate Text Using the LLM
+### 📝 Step 5: Generate Text Using the LLM 🔴 for newer version of transformer max_new_tokens is used instead of max_length 🔴
 ```python
 # Use the model to generate text based on a given prompt
 output = generator("Once upon a time, in a faraway land, there was a magical forest.", max_length=100)
