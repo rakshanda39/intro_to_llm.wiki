@@ -11,7 +11,7 @@
 - ✅ Hands-on coding with Google Colab
 - ✅ Basics of Hugging Face library for LLMs
 
-## 🤖 1. What is a Large Language Model (LLM)? ## 🔴 Simplyfy and add real world example  🔴
+## 🤖 1. What is a Large Language Model (LLM)? 🔴 Simplify and add real world example  🔴
 A Large Language Model (LLM) is a type of machine learning model designed to understand and generate human-like text. It can be trained on massive amounts of text data and is capable of understanding language patterns, answering questions, and even writing essays.
 
 ### 🔍 Example:
