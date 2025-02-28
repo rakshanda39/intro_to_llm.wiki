@@ -98,7 +98,7 @@ The model should answer:
 
 ---
 
-### 🎯 **4. Challenges for You!**  
+### 🔴🎯 **4. Challenges for You!**  
 Try these exercises to test your understanding:
 
 🔹 **Challenge 1: Use the LLM to summarize a paragraph**  
