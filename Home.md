@@ -28,7 +28,7 @@ Chatbots like Siri or Google Assistant are powered by LLMs to respond to your qu
 
 ---
 
-### 🔧 2. **Hands-on: Using a Pre-Trained LLM**
+### 🔧 2. **Hands-on: Using a Pre-Trained LLM** 🔴Explain the interaction of each step
 🚀 **Step 1: Open Google Colab**  
 1️⃣ Open your browser and go to [Google Colab](https://colab.research.google.com).  
 2️⃣ Click + **New Notebook** to create a fresh workspace for your code.
