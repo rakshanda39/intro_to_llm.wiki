@@ -1,8 +1,5 @@
 ## Personal Computer Intro LLMs ##
 
-Here is the updated Markdown with your requested additions:
-
-```markdown
 # 🚀✨ Workshop: Introduction to Large Language Models (LLMs) ✨🚀
 
 ---
@@ -158,7 +155,3 @@ print(result)
 
 🎉 Keep learning AI, and see you at the next workshop! 🚀
 ```
-
----
-
-This version includes the detailed steps for using a pre-trained LLM with the code and the expected output, formatted in Markdown. Let me know if you need further changes!
