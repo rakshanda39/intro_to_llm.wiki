@@ -97,13 +97,16 @@ The model should answer: **"Hugging Face provides tools and models for natural l
 **🔹 Challenge 1:** **Use the LLM to summarize a paragraph**  
 - Input a long paragraph and ask the model to summarize it.  
 - **Hint:** Use the `pipeline('summarization', model='facebook/bart-large-cnn')`  
+- **🔴 Modify the input text to see how different summaries are generated.**
 
 **🔹 Challenge 2:** **Fine-tune the text generation model**  
 - Change the `max_length` parameter in text generation and observe how the output varies.  
+- **🔴 Try different models such as 'EleutherAI/gpt-neo-125M' and compare results.**
 
 **🔹 Challenge 3:** **Use the LLM to classify text**  
 - Use the `pipeline('text-classification', model='distilbert-base-uncased-finetuned-sst-2-english')`  
 - Input a sentence and see if the model labels it as **positive** or **negative** sentiment.  
+- **🔴 Experiment with both neutral and ambiguous sentences to test the model's accuracy.**
 
 ---
 
@@ -135,4 +138,3 @@ print(chatgpt_response)
 🎉 **Keep learning AI, and see you at the next workshop!** 🚀  
 
 ---
-
