@@ -1,5 +1,8 @@
 ## Personal Computer Intro LLMs ##
 
+Here is the updated Markdown with your requested additions:
+
+```markdown
 # 🚀✨ Workshop: Introduction to Large Language Models (LLMs) ✨🚀
 
 ---
@@ -31,42 +34,36 @@ Chatbots like Siri or Google Assistant are powered by LLMs to respond to your qu
 ### 🔧 2. **Hands-on: Using a Pre-Trained LLM**
 🚀 **Step 1: Open Google Colab**  
 1️⃣ Open your browser and go to [Google Colab](https://colab.research.google.com).  
-2️⃣ Click + **New notebook**.
+2️⃣ Click + **New Notebook** to create a fresh workspace for your code.
 
-💾 **Step 2: Install the Hugging Face Library**
+💾 **Step 2: Install the Hugging Face Library**  
+In this step, you’ll install the Hugging Face library that lets us easily interact with pre-trained models. Type the following command into the Colab cell and click **Run (▶️):**
 
 ```bash
 !pip install transformers  # Install Hugging Face's transformer library for LLMs
 ```
 
-▶ Click **Run (▶)** to install the library.
-
-📚 **Step 3: Import Required Libraries**
+📚 **Step 3: Import Required Libraries**  
+Now, import the necessary library to start using LLMs. Run this code:
 
 ```python
 from transformers import pipeline  # Import pipeline from Hugging Face for easy LLM use
 ```
 
-▶ Click **Run (▶)** to import the library.
-
-🧠 **Step 4: Load a Pre-Trained LLM**
-
-```python
-# Load a pre-trained model for text generation
-generator = pipeline('text-generation', model='gpt2')
-```
-
-▶ Click **Run (▶)** to load the model. GPT-2 is a popular LLM used for generating text.
-
-📝 **Step 5: Generate Text Using the LLM**
+🧠 **Step 4: Load a Pre-Trained LLM**  
+Here, we load a pre-trained model, GPT-2, which can generate text based on your prompt. Run the following code:
 
 ```python
-# Use the model to generate text based on a given prompt
-output = generator("Once upon a time, in a faraway land, there was a magical forest.", max_length=100)
-print(output[0]['generated_text'])
+generator = pipeline('text-generation', model='gpt2')  # Load a pre-trained model for text generation
 ```
 
-▶ Click **Run (▶)** to see the model generate a story based on the prompt you gave.
+📝 **Step 5: Generate Text Using the LLM**  
+In this step, you’ll ask the model to generate text based on a starting prompt. Use this code to generate the text:
+
+```python
+output = generator("Once upon a time, in a faraway land, there was a magical forest.", max_new_tokens=100)  # Use max_new_tokens for newer versions of transformers
+print(output[0]['generated_text'])  # Print the generated story
+```
 
 📌 **Expected Output:**  
 The model will generate a continuation of the sentence, such as:  
@@ -98,7 +95,7 @@ The model should answer:
 
 ---
 
-### 🔴🎯 **4. Challenges for You!**  
+### 🎯 **4. Challenges for You!**  
 Try these exercises to test your understanding:
 
 🔹 **Challenge 1: Use the LLM to summarize a paragraph**  
@@ -161,3 +158,7 @@ print(result)
 
 🎉 Keep learning AI, and see you at the next workshop! 🚀
 ```
+
+---
+
+This version includes the detailed steps for using a pre-trained LLM with the code and the expected output, formatted in Markdown. Let me know if you need further changes!
