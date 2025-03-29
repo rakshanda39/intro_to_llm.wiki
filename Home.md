@@ -91,7 +91,7 @@ data
 1️⃣ Click **+ Code** in the top left to add a new code cell.         
 2️⃣ Copy and paste the following code into the new code cell.      
      
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e75157-5c38-800e-97f9-cd963bad5df5)        
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e752d5-37c8-800e-b429-aed5ee8d14ef)        
 
 ```python
 # Import ML model
@@ -121,7 +121,7 @@ model.fit(X, y)
 1️⃣ Click **+ Code** in the top left to add a new code cell.        
 2️⃣ Copy and paste the following code into the new code cell.    
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4daba-c5b8-8009-a355-4478887494c5)  
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e75327-a9c0-800e-8ee1-43449b30d42f)  
 
 ```python
 # Predict score for age 25 
@@ -143,7 +143,7 @@ print("Predicted Score for Age 25:", predicted_score[0])
 1️⃣ Click **+ Code** in the top left to add a new code cell.     
 2️⃣ Copy and paste the following code into the new code cell.    
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4db0d-0190-8009-94c9-3c84d6a9dd55)     
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e753a5-ec7c-800e-8066-aa4b9d35dfb1)     
 
 ```python
 # Import plotting library 
