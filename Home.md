@@ -1,157 +1,196 @@
-## Personal Computer Intro LLMs ##
+# 🚀✨ PC: Simple ML Model Workshop! ✨🚀
 
-# 🚀✨ Workshop: Introduction to Large Language Models (LLMs) ✨🚀
-
----
-
-### 🎯 **Goal**  
-🤖 Understand what a Large Language Model (LLM) is and how it can be used for text generation, question answering, and more, using Python. No prior experience needed—just bring your curiosity! 🚀
-
-### 📌 **What You Will Learn** 🧠💡  
-✅ What is a Large Language Model (LLM)?  
-✅ How do LLMs work?  
-✅ How to use pre-trained LLMs for text generation  
-✅ How to use LLMs for answering questions  
-✅ Hands-on coding with Google Colab  
-✅ Basics of Hugging Face library for LLMs
+## 🎯 Goal
+Welcome, future AI builder! In this hands-on workshop, you'll learn how to build, train, and use a simple Machine Learning (ML) model using Python. No prior experience is needed—just curiosity and excitement! 🤖📊
 
 ---
 
-### 🤖 1. **What is a Large Language Model (LLM)?**
-A Large Language Model (LLM) is a type of machine learning model designed to understand and generate human-like text. It can be trained on massive amounts of text data and is capable of understanding language patterns, answering questions, and even writing essays.
-
-🔍 **Example:**  
-LLMs can help you generate sentences, stories, or even entire articles based on a topic you give them!
-
-📌 **Real-World Example:**  
-Chatbots like Siri or Google Assistant are powered by LLMs to respond to your questions!
-
----
-
-### 🔧 2. **Hands-on: Using a Pre-Trained LLM** 🔴Explain the interaction of each step
-🚀 **Step 1: Open Google Colab**  
-1️⃣ Open your browser and go to [Google Colab](https://colab.research.google.com).  
-2️⃣ Click + **New Notebook** to create a fresh workspace for your code.
-
-💾 **Step 2: Install the Hugging Face Library**  
-In this step, you’ll install the Hugging Face library that lets us easily interact with pre-trained models. Type the following command into the Colab cell and click **Run (▶️):**
-
-```bash
-!pip install transformers  # Install Hugging Face's transformer library for LLMs
-```
-
-📚 **Step 3: Import Required Libraries**  
-Now, import the necessary library to start using LLMs. Run this code:
-
-```python
-from transformers import pipeline  # Import pipeline from Hugging Face for easy LLM use
-```
-
-🧠 **Step 4: Load a Pre-Trained LLM**  
-Here, we load a pre-trained model, GPT-2, which can generate text based on your prompt. Run the following code:
-
-```python
-generator = pipeline('text-generation', model='gpt2')  # Load a pre-trained model for text generation
-```
-
-📝 **Step 5: Generate Text Using the LLM**  
-In this step, you’ll ask the model to generate text based on a starting prompt. Use this code to generate the text:
-
-```python
-output = generator("Once upon a time, in a faraway land, there was a magical forest.", max_new_tokens=100)  # Use max_new_tokens for newer versions of transformers
-print(output[0]['generated_text'])  # Print the generated story
-```
-
-📌 **Expected Output:**  
-The model will generate a continuation of the sentence, such as:  
-"Once upon a time, in a faraway land, there was a magical forest. The forest was full of creatures who could speak to humans, and they lived in harmony with the environment..."
+## 📌 What You Will Learn 🧠💡
+✅ What is a ML model 🏗️  
+✅ What Linear Regression is and how it works 📈  
+✅ How to prepare data for ML 📂  
+✅ How to train a simple ML model 🤖  
+✅ How to make predictions with the model 🔮  
+✅ How to visualize ML predictions 🎨📊  
 
 ---
 
-### 🤖 3. **Using LLMs for Question Answering**
-🧠 **Step 6: Use the LLM for Question Answering**
+## 🤖 1. What is a ML Model?
 
-```python
-# Load a pre-trained model for question answering
-qa_pipeline = pipeline('question-answering', model='distilbert-base-uncased-distilled-squad')
+**ML = Computers that Learn!** 💡  
+A ML model is a program that learns from data to make predictions. Instead of being manually programmed with rules, ML models find patterns in data and use them to predict future data.
 
-# Example question and context
-context = "Hugging Face is a company that provides tools and models for natural language processing. Their library, Transformers, is widely used in AI."
-question = "What does Hugging Face do?"
-
-# Use the model to answer the question based on the context
-result = qa_pipeline(question=question, context=context)
-print("Answer:", result['answer'])
-```
-
-▶ Click **Run (▶)** to see how the LLM answers a question based on the given text.
-
-📌 **Expected Output:**  
-The model should answer:  
-"Hugging Face provides tools and models for natural language processing."
+### 💡 Where is ML used?
+- 🛍️ **Amazon & Shopify** → Suggests products based on your shopping history  
+- 📺 **Netflix & YouTube** → Recommends movies & videos you might like  
+- 🦱 **Face Unlock** → Recognizes your face using AI  
+💡 **Think:** Can you think of other places you see ML in action? 🤔  
 
 ---
 
-### 🎯 **4. Challenges for You!**  
-Try these exercises to test your understanding:
+## 📈 2. What is Linear Regression?
 
-🔹 **Challenge 1: Use the LLM to summarize a paragraph**  
-What to do:  
-Take a long paragraph and ask the model to summarize it for you.  
-Hint: Use the pipeline('summarization', model='facebook/bart-large-cnn')  
-🔴 **What you need to do:** Modify the input paragraph and see how different summaries are generated.
+Linear Regression helps us find patterns in data and make predictions. 📊
 
-```python
-from transformers import pipeline
-summarizer = pipeline('summarization', model='facebook/bart-large-cnn')
+### 🔍 Example: 
+Imagine tracking students’ ages and their test scores:
+- A **20-year-old** scores **76** points
+- A **22-year-old** scores **78** points
+- A **24-year-old** scores **80** points
 
-paragraph = """
-Your long paragraph goes here. 
-This is an example of a long paragraph that might be used in the exercise.
-"""
-summary = summarizer(paragraph)
-print(summary[0]['summary_text'])
-```
-
-🔹 **Challenge 2: Fine-tune the text generation model**  
-What to do:  
-In text generation, you can change the `max_length` to control how long or short the story is. Try changing it and observe how the output varies.  
-Hint: Try using a different model such as 'EleutherAI/gpt-neo-125M' and compare the results.
-
-```python
-# Load a different model
-generator = pipeline('text-generation', model='EleutherAI/gpt-neo-125M')
-
-# Generate text
-output = generator("Once upon a time, in a faraway land, there was a magical forest.", max_length=100)
-print(output[0]['generated_text'])
-```
-
-🔹 **Challenge 3: Use the LLM to classify text**  
-What to do:  
-Use the model to classify whether a sentence is positive or negative. This is called sentiment analysis.  
-Hint: Use the pipeline('text-classification', model='distilbert-base-uncased-finetuned-sst-2-english') model to classify the sentiment.
-
-```python
-# Sentiment analysis
-classifier = pipeline('text-classification', model='distilbert-base-uncased-finetuned-sst-2-english')
-
-sentence = "I love programming!"
-result = classifier(sentence)
-print(result)
-```
-
-🔴 **What you need to do:** Experiment with different kinds of sentences—positive, negative, and neutral—and see how the model reacts.
+📌 **Pattern:** As **age increases, scores increase**.  
+📌 **Linear Regression** finds the best rule (line) to predict new scores.  
+📌 **Super Simple Math (No Formulas!):**  
+If each extra year **adds** about **2** points to the score…  
+Then a **26-year-old** might score **82** points.  
+💡 **That’s Linear Regression!** 🎉
 
 ---
 
-### 🎯 **6. Wrap-Up & Next Steps**  
-🎉 Congratulations! You learned how to:  
-✅ Use a Large Language Model (LLM) for text generation and question answering.  
-✅ Get started with the Hugging Face library.  
-✅ Create fun projects using AI-driven text generation.
+## 🔍 3. Hands-on: Preparing a Dataset for ML Model
 
-🚀 **Next Workshop: Deep Dive into NLP with Transformers!** 🤖
+### 🚀 Step 1: Open [Google Colab](https://colab.research.google.com/)
+1️⃣ Open your browser and go to **Google Colab**.
+2️⃣ Click **+ New notebook**.
 
-🎉 Keep learning AI, and see you at the next workshop! 🚀
+### 💾 Step 2: Load and Explore the Dataset
+➕🐍 **Add a New Code Cell**  
+1️⃣ Click **+ Code** in the top left to add a new code cell.
+2️⃣ Copy and paste the following code:
+
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e488d4-cfd4-8009-a217-ef421b80a8e7)  
+```python
+# Import Pandas for data handling
+import pandas as pd  
+
+# Create a small dataset
+data = pd.DataFrame({
+    'Age': [18, 20, 22, 24, 26, 28, 30],
+    'Score': [70, 76, 78, 80, 85, 87, 90]  
+})
+
+# Display the dataset
+data
 ```
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c84802-3138-8002-81a4-b7c3466bfeb8/)
+
+3️⃣ Click **Run (▶)** and check the dataset! 
+
+✅ You should now see a table with student ages and scores! The dataset is now ready for exploration. 🎉
+
+---
+
+## 🤖 4. Training a Simple ML Model
+➕🐍 **Add a New Code Cell**     
+1️⃣ Click + Code in the top left to add a new code cell.     
+2️⃣ Copy and paste the following code into the new code cell.       
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4db6e-6360-8009-8c45-75eedbdd9786)     
+
+```python
+# Import ML model
+from sklearn.linear_model import LinearRegression  
+
+# Feature (Input: Age) converted to array
+X = data[['Age']].values  
+# Target (Output: Score) converted to array
+y = data['Score'].values  
+
+# Create the model
+model = LinearRegression()  
+# Train the model
+model.fit(X, y)  
+```
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c1a6-ec0c-8002-9e5b-8833d632e572/)
+
+3️⃣ Click Run (▶) to train the ML model!
+
+✅ Model trained successfully! Your ML model is now ready to make predictions. 🎉
+
+---
+
+## 🔮 **5. Making Predictions with ML**
+➕🐍 **Add a New Code Cell**
+1️⃣ Click + Code in the top left to add a new code cell.
+2️⃣ Copy and paste the following code into the new code cell.
+
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4daba-c5b8-8009-a355-4478887494c5)  
+
+```python
+# Predict score for age 25 
+predicted_score = model.predict([[25]]) 
+# Print prediction
+print("Predicted Score for Age 25:", predicted_score[0])
+```
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c20b-00c0-8002-accf-731a62f32f0e/)
+
+3️⃣ Click Run (▶) to see the prediction!
+
+✅ You should now see the predicted score for age 25! 🎉
+
+---
+
+## 🎨 6. Visualizing ML Predictions
+➕🐍 **Add a New Code Cell**
+1️⃣ Click + Code in the top left to add a new code cell.
+2️⃣ Copy and paste the following code into the new code cell.
+
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4db0d-0190-8009-94c9-3c84d6a9dd55)     
+
+```python
+# Import plotting library 
+import matplotlib.pyplot as plt 
+import numpy as np 
+
+# Generate a smooth range of age values from 18 to 30
+age_range = np.linspace(18, 30, 100).reshape(-1, 1)
+# Predict scores for these age values
+predicted_scores = model.predict(age_range)   
+
+# Scatter plot of the actual data
+plt.scatter(data['Age'], data['Score'], color='blue', label='Actual Data')
+# Prediction line
+plt.plot(age_range, predicted_scores, color='red', label='Prediction Line')
+
+plt.xlabel('Age')
+plt.ylabel('Score')
+plt.title('ML Model: Predicting Scores Based on Age')
+plt.legend()
+plt.show()
+```
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c282-b3cc-8002-bc4d-f13e72845ad4/)
+
+3️⃣ Click Run (▶) and check the graph! 🎨📊
+
+✅ You should now see a graph with actual data points and a prediction line! 🎉
+
+🎯 Challenge
+
+- Go back to the first code cell and make changes to the dataset.
+- **Rerun all the cells** (▶) and observe how the results evolve!
+---
+
+## 🎯 **7. Wrap-Up & Next Steps**
+🎉 **Great job!** You just built, trained, and tested your first ML model! Here’s what we covered:
+✅ ML helps computers learn from data 🤖📊  
+✅ Linear Regression finds patterns and predicts outcomes 📈  
+✅ We trained a simple ML model to predict test scores based on age 🏆  
+✅ We visualized predictions with a graph 🎨📊  
+
+🚀 **Next Workshop:** 🧠 [**Deep Neural Network (DNN)**](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-dnn)
+
+---
+
+## 🔗 Additional AI Resources 📚
+- [Google Colab Guide](https://colab.research.google.com/)
+- [Python Introduction](https://www.learnpython.org/)
+- [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course)
+- [Microsoft Learn - Introduction to Machine Learning](https://learn.microsoft.com/en-us/training/paths/machine-learning-fundamentals/)
+
+---
+
+## 📝 Workshop Feedback Survey
+Thanks for completing this workshop! 🎆
+We'd love to hear what you think so we can make future workshops even better. 💡  
+📌 [**Survey link**](https://docs.google.com/forms/d/e/1FAIpQLSfqnVP2EwGiwS1RLEvOUH8po0QTlQngSONuWELZ6d-YV5ulyg/viewform)
+
+---
