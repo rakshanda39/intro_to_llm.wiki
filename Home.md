@@ -1,7 +1,7 @@
 # 🚀✨ PC: Simple ML Model Workshop! ✨🚀
 
 ## 🎯 Goal
-Welcome, future AI builder! In this hands-on workshop, you'll learn how to build, train, and use a simple Machine Learning (ML) model using Python. No prior experience is needed—just curiosity and excitement! 🤖📊
+Welcome, future AI builder! In this hands-on workshop, you'll learn how to **build, train, and use a simple Machine Learning (ML) model** using Python. No prior experience is needed—just curiosity and excitement! 🤖📊
 
 ---
 
@@ -15,50 +15,55 @@ Welcome, future AI builder! In this hands-on workshop, you'll learn how to build
 
 ---
 
-## 🤖 1. What is a ML Model?
+## 🤖 **1. What is a ML Model?**
 
-**ML = Computers that Learn!** 💡  
-A ML model is a program that learns from data to make predictions. Instead of being manually programmed with rules, ML models find patterns in data and use them to predict future data.
+## **ML = Computers that Learn!** 💡  
+A **ML model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to predict future data.
 
 ### 💡 Where is ML used?
-- 🛍️ **Amazon & Shopify** → Suggests products based on your shopping history  
-- 📺 **Netflix & YouTube** → Recommends movies & videos you might like  
-- 🦱 **Face Unlock** → Recognizes your face using AI  
+- 🛍️ **Amazon & Shopify** → Suggests products based on your shopping history     
+- 📺 **Netflix & YouTube** → Recommends movies & videos you might like     
+- 🦱 **Face Unlock** → Recognizes your face using AI     
+
 💡 **Think:** Can you think of other places you see ML in action? 🤔  
 
 ---
 
-## 📈 2. What is Linear Regression?
+## 📈 **2. What is Linear Regression?**
 
-Linear Regression helps us find patterns in data and make predictions. 📊
+Linear Regression helps us **find patterns** in data and **make predictions.** 📊   
 
-### 🔍 Example: 
-Imagine tracking students’ ages and their test scores:
-- A **20-year-old** scores **76** points
-- A **22-year-old** scores **78** points
-- A **24-year-old** scores **80** points
+🔍 Example: Imagine tracking students’ ages and their test scores:
+- A **20-year-old** scores **76** points    
+- A **22-year-old** scores **78** points   
+- A **24-year-old** scores **80** points     
 
-📌 **Pattern:** As **age increases, scores increase**.  
-📌 **Linear Regression** finds the best rule (line) to predict new scores.  
+📌 **Pattern:** As **age increases, scores increase**.   
+  
+📌 **Linear Regression** finds the best rule (line) to predict new scores. 
+ 
 📌 **Super Simple Math (No Formulas!):**  
-If each extra year **adds** about **2** points to the score…  
-Then a **26-year-old** might score **82** points.  
+
+- If each extra year **adds** about **2** points to the score…  
+- Then a **26-year-old** might score **82** points. 
+ 
 💡 **That’s Linear Regression!** 🎉
 
 ---
 
 ## 🔍 3. Hands-on: Preparing a Dataset for ML Model
 
-### 🚀 Step 1: Open [Google Colab](https://colab.research.google.com/)
-1️⃣ Open your browser and go to **Google Colab**.
-2️⃣ Click **+ New notebook**.
+### 🚀 Step 1: Open [Google Colab](https://colab.research.google.com/)         
+1️⃣ Open your browser and go to **Google Colab**.        
+2️⃣ Click **+ New notebook**.       
 
-### 💾 Step 2: Load and Explore the Dataset
-➕🐍 **Add a New Code Cell**  
-1️⃣ Click **+ Code** in the top left to add a new code cell.
-2️⃣ Copy and paste the following code:
+### 💾 Step 2: Load and Explore the Dataset        
+➕🐍 **Add a New Code Cell**     
+1️⃣ Click **+ Code** in the top left to add a new code cell.       
+2️⃣ Copy and paste the following code:       
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e488d4-cfd4-8009-a217-ef421b80a8e7)  
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e488d4-cfd4-8009-a217-ef421b80a8e7) 
+ 
 ```python
 # Import Pandas for data handling
 import pandas as pd  
@@ -81,10 +86,12 @@ data
 ---
 
 ## 🤖 4. Training a Simple ML Model
-➕🐍 **Add a New Code Cell**     
-1️⃣ Click + Code in the top left to add a new code cell.     
-2️⃣ Copy and paste the following code into the new code cell.       
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4db6e-6360-8009-8c45-75eedbdd9786)     
+
+➕🐍 **Add a New Code Cell**               
+1️⃣ Click **+ Code** in the top left to add a new code cell.         
+2️⃣ Copy and paste the following code into the new code cell.      
+     
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4db6e-6360-8009-8c45-75eedbdd9786)        
 
 ```python
 # Import ML model
@@ -109,9 +116,10 @@ model.fit(X, y)
 ---
 
 ## 🔮 **5. Making Predictions with ML**
-➕🐍 **Add a New Code Cell**
-1️⃣ Click + Code in the top left to add a new code cell.
-2️⃣ Copy and paste the following code into the new code cell.
+
+➕🐍 **Add a New Code Cell**       
+1️⃣ Click **+ Code** in the top left to add a new code cell.        
+2️⃣ Copy and paste the following code into the new code cell.    
 
 🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4daba-c5b8-8009-a355-4478887494c5)  
 
@@ -130,9 +138,10 @@ print("Predicted Score for Age 25:", predicted_score[0])
 ---
 
 ## 🎨 6. Visualizing ML Predictions
-➕🐍 **Add a New Code Cell**
-1️⃣ Click + Code in the top left to add a new code cell.
-2️⃣ Copy and paste the following code into the new code cell.
+
+➕🐍 **Add a New Code Cell**              
+1️⃣ Click **+ Code** in the top left to add a new code cell.     
+2️⃣ Copy and paste the following code into the new code cell.    
 
 🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4db0d-0190-8009-94c9-3c84d6a9dd55)     
 
@@ -163,13 +172,14 @@ plt.show()
 
 ✅ You should now see a graph with actual data points and a prediction line! 🎉
 
-🎯 Challenge
+🎯 **Challenge**
 
-- Go back to the first code cell and make changes to the dataset.
+- Go back to the first code cell and make changes to the dataset.           
 - **Rerun all the cells** (▶) and observe how the results evolve!
 ---
 
 ## 🎯 **7. Wrap-Up & Next Steps**
+
 🎉 **Great job!** You just built, trained, and tested your first ML model! Here’s what we covered:
 ✅ ML helps computers learn from data 🤖📊  
 ✅ Linear Regression finds patterns and predicts outcomes 📈  
