@@ -17,7 +17,7 @@ Welcome, future AI builder! In this hands-on workshop, you'll learn how to **bui
 
 ## 🤖 **1. What is a ML Model?**
 
-## **ML = Computers that Learn!** 💡
+## **ML = Computers that Learn!** 💡       
 A **ML model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to predict future data.
 
 ### 💡 Where is ML used?
