@@ -193,7 +193,7 @@ plt.show()
 ## 🔗 Additional AI Resources 📚
 - [Google Colab Guide](https://colab.research.google.com/)
 - [Python Introduction](https://www.w3schools.com/python/python_intro.asp)(Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)
-- [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course)
+- [What is machine learning?](https://www.ibm.com/think/topics/machine-learning)
 - [Microsoft Learn - Introduction to Machine Learning](https://learn.microsoft.com/en-us/training/modules/introduction-to-machine-learning/)
 
 ---
