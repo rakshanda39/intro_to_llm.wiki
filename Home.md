@@ -17,7 +17,7 @@ Welcome, future AI builder! In this hands-on workshop, you'll learn how to **bui
 
 ## 🤖 **1. What is a ML Model?**
 
-## **ML = Computers that Learn!** 💡  
+## **ML = Computers that Learn!** 💡          
 A **ML model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to predict future data.
 
 ### 💡 Where is ML used?
@@ -60,7 +60,7 @@ Linear Regression helps us **find patterns** in data and **make predictions.** �
 ### 💾 Step 2: Load and Explore the Dataset        
 ➕🐍 **Add a New Code Cell**     
 1️⃣ Click **+ Code** in the top left to add a new code cell.       
-2️⃣ Copy and paste the following code:       
+2️⃣ Copy and paste the following code into the new code cell.       
 
 🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e488d4-cfd4-8009-a217-ef421b80a8e7) 
  
